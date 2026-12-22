@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Simple Druid Mana
+## Notes: Shows a mana bar on the player frame while in cat or bear form.
+## Author: miyanko
+## Version: @project-version@
+## Category: User Interface
+## IconTexture: 132136
+## X-Curse-Project-ID: 1894522
+
+SimpleDruidMana.lua
